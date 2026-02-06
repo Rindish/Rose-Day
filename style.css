@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Card */
+.card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  color: #fff;
+  animation: fadeIn 2s ease;
+}
+
+.title {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+/* Rose */
+.rose {
+  font-size: 5rem;
+  margin: 15px 0;
+  animation: bloom 2s infinite alternate;
+}
+
+@keyframes bloom {
+  from { transform: scale(1); }
+  to { transform: scale(1.15); }
+}
+
+/* Text */
+.text {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  margin: 20px 0;
+  min-height: 120px;
+}
+
+/* Button */
+button {
+  padding: 12px 26px;
+  border-radius: 25px;
+  border: none;
+  background: #fff;
+  color: #e75480;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+/* Signature */
+.signature {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+/* Falling petals */
+.petals::before {
+  content: "🌹 🌸 🌷 💮 🌺";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  font-size: 2rem;
+  opacity: 0.35;
+  animation: petalsFall 14s linear infinite;
+}
+
+@keyframes petalsFall {
+  from { transform: translateY(-120%); }
+  to { transform: translateY(120%); }
+}
+
+/* Fade */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
